@@ -1,0 +1,5 @@
+If Netflix is not working properly, first check your internet connection and restart your device. Ensure your Netflix app is updated to the latest version.
+
+If videos are buffering or not loading, try restarting your router or switching to a different network. Clearing the app cache or reinstalling the app may also resolve issues.
+
+If you cannot log in, verify your email and password or reset your password if necessary. You can also visit the Netflix Help Center for additional support and troubleshooting steps.
